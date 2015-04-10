@@ -23,3 +23,6 @@ Detection possibilities:
 * Chewing
 * Laughing
 * Heavy breathing
+
+Use cases:
+...
