@@ -1,6 +1,6 @@
 Sound, a non-invasive way of detecting health signals.
 
-Few possibilities:
+Detection possibilities:
 * Gait
 * Mood
 * Stress
